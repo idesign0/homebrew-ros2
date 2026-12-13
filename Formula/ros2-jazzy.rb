@@ -2,11 +2,11 @@ class Ros2Jazzy < Formula
   desc "ROS 2 Jazzy for macOS"
   homepage "https://github.com/idesign0/homebrew-ros2"
 
-  version "26.12.10.18"
+  version "26.12.13.19"
 
   url "https://github.com/idesign0/homebrew-ros2/releases/download/jazzy-#{version}/ros2-jazzy-macos-#{version}.tar.xz"
 
-  sha256 "d78b249dcaac3a3235522849c5bd43fc9af8d698a708f4445ad1c11b04f033e6"
+  sha256 "5d2aba2ee0fdddf7bf2b349527f02b12f0990e30c390fe31ac8228969ac83aa1"
 
   # Deliberately NOT linked into HOMEBREW_PREFIX.
   #
